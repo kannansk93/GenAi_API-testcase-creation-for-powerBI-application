@@ -1,0 +1,33 @@
+{
+    "id": "chatcmpl-9dbb07fb-b625-4a40-ba81-ff9f949eb745",
+    "object": "chat.completion",
+    "created": 1781893319,
+    "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Based on the provided user story, I'll create a set of high-quality test cases for the Power BI application using the RAW data set as a pre-request, with login functionality.\n\n**Test Case 1: Successful Login via SSO**\n\n* Preconditions:\n\t+ Valid enterprise credentials\n\t+ User has access to the Power BI application\n\t+ API Management server is running\n* Steps:\n\t1. Launch the Power BI application\n\t2. Enter valid enterprise credentials\n\t3. Click the login button\n\t4. Verify that the user is redirected to the Power BI dashboard for Signal Management\n\t5. Verify that the user session is established securely without requiring manual credential re-entry\n* Expected Result:\n\t+ User is logged in successfully\n\t+ User is redirected to the Power BI dashboard for Signal Management\n\t+ User session is established securely\n\n**Test Case 2: Session Timeout**\n\n* Preconditions:\n\t+ Valid enterprise credentials\n\t+ User has access to the Power BI application\n\t+ API Management server is running\n\t+ User is logged in\n* Steps:\n\t1. Wait for the configured duration (e.g., 15 minutes) without any activity\n\t2. Attempt to perform an action on the dashboard (e.g., filter data)\n\t3. Verify that the user is logged out and redirected to the login page\n\t4. Verify that the error message \"Session expired due to inactivity\" is displayed\n* Expected Result:\n\t+ User is logged out after the configured duration\n\t+ User is redirected to the login page with the correct error message\n\n**Test Case 3: Re-login via SSO**\n\n* Preconditions:\n\t+ Valid enterprise credentials\n\t+ User has access to the Power BI application\n\t+ API Management server is running\n\t+ User session has timed out\n* Steps:\n\t1. Enter valid enterprise credentials\n\t2. Click the login button\n\t3. Verify that the user is redirected to the Power BI dashboard for Signal Management\n\t4. Verify that the user's previous session is restored without data loss\n* Expected Result:\n\t+ User is logged in successfully\n\t+ User's previous session is restored without data loss\n\n**Test Case 4: Signal Management Access**\n\n* Preconditions:\n\t+ Valid enterprise credentials\n\t+ User has access to the Power BI application\n\t+ API Management server is running\n\t+ User is logged in\n* Steps:\n\t1. Verify that the user can view signals as per their role permissions\n\t2. Verify that the user can filter signals\n\t3. Verify that the user can analyze signals\n* Expected Result:\n\t+ User can view, filter, and analyze signals as per their role permissions\n\n**Test Case 5: Audit Logging**\n\n* Preconditions:\n\t+ Valid enterprise credentials\n\t+ User has access to the Power BI application\n\t+ API Management server is running\n\t+ User is logged in\n* Steps:\n\t1. Perform a successful login\n\t2. Perform a logout\n\t3. Perform a timeout\n\t4. Verify that the audit trail logs capture user ID, timestamp, and action type\n* Expected Result:\n\t+ Audit trail logs capture user ID, timestamp, and action type for successful logins, logouts, and timeouts\n\n**Test Case 6: Invalid Credentials**\n\n* Preconditions:\n\t+ Invalid enterprise credentials\n\t+ User has access to the Power BI application\n\t+ API Management server is running\n* Steps:\n\t1. Enter invalid enterprise credentials\n\t2. Click the login button\n\t3. Verify that the error message \"Invalid username or password\" is displayed\n* Expected Result:\n\t+ Login fails with the correct error message\n\n**Test Case 7: Expired Session**\n\n* Preconditions:\n\t+ Valid enterprise credentials\n\t+ User has access to the Power BI application\n\t+ API Management server is running\n\t+ User session has timed out\n* Steps:\n\t1. Attempt to perform an action on the dashboard (e.g., filter data)\n\t2. Verify that the user is blocked and prompted for re-login\n* Expected Result:\n\t+ User is blocked and prompted for re-login\n\n**Test Case 8: Unauthorized Access using Login Page**\n\n* Preconditions:\n\t+ Invalid enterprise credentials\n\t+ User does not have access to the Power BI application\n\t+ API Management server is running\n* Steps:\n\t1. Enter invalid enterprise credentials\n\t2. Click the login button\n\t3. Verify that access is denied\n* Expected Result:\n\t+ Access is denied\n\n**Test Case 9: Broken SSO Flow**\n\n* Preconditions:\n\t+ Valid enterprise credentials\n\t+ User has access to the Power BI application\n\t+ API Management server is running\n\t+ SSO flow is broken\n* Steps:\n\t1. Attempt to login using SSO\n\t2. Verify that the SSO flow fails\n* Expected Result:\n\t+ SSO flow fails and user is not logged in\n\n**Test Case 10: Data Refresh and Visualization**\n\n* Preconditions:\n\t+ Valid enterprise credentials\n\t+ User has access to the Power BI application\n\t+ API Management server is running\n\t+ User is logged in\n* Steps:\n\t1. Verify that data refresh works seamlessly after SSO login\n\t2. Verify that visualization functions work seamlessly after SSO login\n* Expected Result:\n\t+ Data refresh and visualization functions work seamlessly after SSO login\n\nThese test cases cover the acceptance criteria, priority, and risk mentioned in the user story. They also include additional test cases to cover unauthorized access, broken SSO flow, and data refresh and visualization."
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "queue_time": 0.050810741,
+        "prompt_tokens": 435,
+        "prompt_time": 0.021427928,
+        "completion_tokens": 1160,
+        "completion_time": 2.631433147,
+        "total_tokens": 1595,
+        "total_time": 2.652861075
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_79da0e0073",
+    "x_groq": {
+        "id": "req_01kvghwgdmfm5t2hb5tgt2v7ws",
+        "seed": 1631421806
+    },
+    "service_tier": "on_demand"
+}
